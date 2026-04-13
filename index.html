@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DIMEX SBI Portal</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">DIMEX SBI Portal</div>
+    <nav class="nav-links">
+      <button class="nav-btn active" data-target="dashboard">Beranda</button>
+      <button class="nav-btn" data-target="dimex-cafe">Dimex Cafe</button>
+      <button class="nav-btn" data-target="dimex-training">Dimex Training</button>
+      <button class="nav-btn" data-target="dimex-project">Dimex Project</button>
+      <button class="nav-btn" data-target="digital-center">Digital Center SBI</button>
+      <button class="nav-btn" data-target="faq">Bantuan & FAQ</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section id="dashboard" class="page active">
+      <div class="section-header">
+        <h1>Beranda</h1>
+        <p>Ringkasan cepat dan pintasan aplikasi favorit Anda.</p>
+      </div>
+
+      <div class="banner card">
+        <div class="banner-title">Pengumuman DIMEX SBI</div>
+        <p>Selamat datang di portal DIMEX! Jangan lewatkan sesi sharing dan training terbaru minggu ini.</p>
+      </div>
+
+      <div class="grid-2">
+        <div class="card small-card">
+          <h2>Jadwal Terdekat</h2>
+          <ul class="summary-list" id="upcoming-schedule"></ul>
+        </div>
+        <div class="card small-card">
+          <h2>Aplikasi Favorit</h2>
+          <div class="app-links" id="favorite-apps"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="dimex-cafe" class="page">
+      <div class="section-header">
+        <h1>Dimex Cafe</h1>
+        <p>Pusat sesi sharing, request topik, dan arsip materi.</p>
+      </div>
+
+      <div class="card">
+        <h2>Agenda & Timeline</h2>
+        <div class="timeline" id="cafe-timeline"></div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <h2>Request Topik / Speaker</h2>
+          <form id="cafe-form">
+            <label>Nama</label>
+            <input type="text" placeholder="Nama Anda" required />
+            <label>Topik atau Idea</label>
+            <textarea placeholder="Tuliskan topik sharing..." required></textarea>
+            <button type="submit">Kirim Request</button>
+          </form>
+        </div>
+        <div class="card">
+          <h2>Arsip Materi</h2>
+          <div class="resource-list" id="cafe-resources"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="dimex-training" class="page">
+      <div class="section-header">
+        <h1>Dimex Training</h1>
+        <p>Katalog training, pendaftaran kelas, dan integrasi IDP.</p>
+      </div>
+
+      <div class="card note-card">
+        <strong>Catatan:</strong> Modul ini mendukung pelacakan riwayat training dan relasi ke Individual Development Plan (IDP).</div>
+
+      <div class="training-grid" id="training-catalog"></div>
+    </section>
+
+    <section id="dimex-project" class="page">
+      <div class="section-header">
+        <h1>Dimex Project</h1>
+        <p>Showcase proyek digital & inovasi SBI dalam satu tampilan.</p>
+      </div>
+
+      <div class="project-filters card">
+        <button class="filter-btn active" data-status="all">Semua</button>
+        <button class="filter-btn" data-status="Planning">Planning</button>
+        <button class="filter-btn" data-status="On-Progress">On-Progress</button>
+        <button class="filter-btn" data-status="Done">Done</button>
+      </div>
+
+      <div class="kanban-board" id="project-board"></div>
+    </section>
+
+    <section id="digital-center" class="page">
+      <div class="section-header">
+        <h1>Digital Center SBI</h1>
+        <p>Direktori lengkap aplikasi perusahaan.</p>
+      </div>
+
+      <div class="card directory-card" id="app-directory"></div>
+    </section>
+
+    <section id="faq" class="page">
+      <div class="section-header">
+        <h1>Bantuan & FAQ</h1>
+        <p>Panduan penggunaan aplikasi dan kontak IT Helpdesk.</p>
+      </div>
+
+      <div class="grid-2">
+        <div class="card faq-card" id="faq-list"></div>
+        <div class="card helpdesk-card">
+          <h2>Kontak IT Helpdesk</h2>
+          <p>Jika Anda mengalami kendala, hubungi tim IT Helpdesk berikut:</p>
+          <ul>
+            <li>Email: helpdesk@sbi.co.id</li>
+            <li>Telepon: +62 21 1234 5678</li>
+            <li>Chat: <strong>DIMEX IT Support</strong> di Teams</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
